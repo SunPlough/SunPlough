@@ -8,7 +8,7 @@
 
 [![宝剑侍从：单张塔罗牌与飞向城市的折纸鸟](https://raw.githubusercontent.com/SunPlough/page-of-swords/main/assets/page-of-swords.png)](https://github.com/SunPlough/page-of-swords)
 
-宝剑侍从是 ARCANA 中负责网站防护的轻量级蓝队智能体，面向个人网站和小型服务器。它的设计围绕站长看到告警时最关心的三个问题：**发生了什么？攻击得手了吗？接下来该怎么做？**
+宝剑侍从是 ARCANA 中负责安全的轻量级蓝队智能体，目标是让没有专职安全人员的小型网站，也能独立做好服务器的日常安全运维。它平时检查隐患、留意异常；网站疑似被攻破时，先查清攻击者怎么进来的、做了什么，再给出处置方案，**经你确认后动手处理**。目前处于规划阶段，计划支持 Windows 和 Linux。
 
 ## [缝合怪.skill](https://github.com/SunPlough/fengheguai-skill) · Skill 组装器
 
